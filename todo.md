@@ -1,4 +1,3 @@
-
 # TODO — TP Préparation Examen (Décembre 2026)
 
 **Coopérative de livraison à moto, Antananarivo** — PHP Flight MVC, MySQL ou PostgreSQL
@@ -14,17 +13,17 @@
 
 ## Identification du groupe
 
-| Champ                             | Valeur |
-| --------------------------------- | ------ |
-| Étudiant 1 : nom, prénom        |        |
-| Étudiant 1 : numéro étudiant   |        |
-| Étudiant 1 : user Git            |        |
-| Étudiant 2 : nom, prénom        |        |
-| Étudiant 2 : numéro étudiant   |        |
-| Étudiant 2 : user Git            |        |
-| SGBD choisi (MySQL ou PostgreSQL) |        |
-| Lien du dépôt Git               |        |
-| Date de dernière mise à jour    |        |
+| Champ                             | Valeur                                            |
+| --------------------------------- | ------------------------------------------------- |
+| Étudiant 1 : nom, prénom        | RANJANAVALONA Miangola Natty                      |
+| Étudiant 1 : numéro étudiant   | ETU004834                                         |
+| Étudiant 1 : user Git            | Natty216                                          |
+| Étudiant 2 : nom, prénom        | ANDRIATSILAVO Laingotiana Ny Andry Fitiavana Elia |
+| Étudiant 2 : numéro étudiant   | ETU004832                                         |
+| Étudiant 2 : user Git            | Pota-ta                                           |
+| SGBD choisi (MySQL ou PostgreSQL) | MysQl                                             |
+| Lien du dépôt Git               |                                                   |
+| Date de dernière mise à jour    | 14/12/26                                          |
 
 ## Avancement global
 
@@ -44,14 +43,14 @@
 
 ## 0. Préparation
 
-| ✔  | Tâche                                                                         | Qui | Statut   | Remarque |
-| --- | ------------------------------------------------------------------------------ | --- | -------- | -------- |
-| [ ] | Dépôt Git créé et partagé avec l'enseignant                               |     | À faire |          |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |     | À faire |          |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`)    |     | À faire |          |
-| [ ] | Connexion à la base configurée et testée                                    |     | À faire |          |
-| [ ] | Répartition des tâches entre les deux membres du binôme                     |     | À faire |          |
-| [ ] | Lecture complète du sujet et liste des questions au besoin                    |     | À faire |          |
+| ✔    | Tâche                                                                         | Qui       | Statut   | Remarque |
+| ----- | ------------------------------------------------------------------------------ | --------- | -------- | -------- |
+| [x ] | Dépôt Git créé et partagé avec l'enseignant                               | Fitiavana | Fait     |          |
+| [ x]  | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Natty     | Fait     |          |
+| [ ]   | Structure MVC en place (`controllers`, `models`, `views`, `config`)    |           | À faire |          |
+| [ ]   | Connexion à la base configurée et testée                                    |           | À faire |          |
+| [ ]   | Répartition des tâches entre les deux membres du binôme                     |           | À faire |          |
+| [ ]   | Lecture complète du sujet et liste des questions au besoin                    |           | À faire |          |
 
 ## 1. Conception de la base de données
 
